@@ -27,6 +27,7 @@ This project demonstrates the full pipeline of LLM quantization:
 # Repository Structure
 llm-quantization-study/
 
+```
 ├── notebooks/
 │ ├── quant_math_from_scratch.ipynb
 │ ├── custom_quant_linear.ipynb
@@ -34,10 +35,6 @@ llm-quantization-study/
 │ ├── benchmark_fp16_int8_4bit.ipynb
 │ └── analysis_and_insights.ipynb
 
-├── docker/
-│ ├── Dockerfile
-│ ├── docker-compose.yml
-│ └── inference_server.py
 │
 ├── benchmarks/
 │ └── benchmark_results.csv
@@ -46,6 +43,7 @@ llm-quantization-study/
 │ └── run_benchmark.py
 │
 └── README.md
+```
 
 
 
